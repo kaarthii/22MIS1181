@@ -1,0 +1,12 @@
+{
+  "name": "afformed-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "logging-middleware"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=logging-middleware",
+    "build": "npm run build --workspace=logging-middleware"
+  }
+}
